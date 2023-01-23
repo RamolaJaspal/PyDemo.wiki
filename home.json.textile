@@ -16,4 +16,4 @@
     "https://i.dummyjson.com/data/products/9/4.jpg",
     "https://i.dummyjson.com/data/products/9/thumbnail.jpg"
   ]
-}
+}{'a': 'b'}
